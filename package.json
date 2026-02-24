@@ -41,7 +41,7 @@
     "link": "bun link"
   },
   "dependencies": {
-    "commander": "^13.0.0",
+    "commander": "^14.0.3",
     "@commander-js/extra-typings": "^13.0.0",
     "cli-table3": "^0.6.5",
     "chalk": "^5.4.0"
