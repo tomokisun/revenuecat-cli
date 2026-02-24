@@ -1,0 +1,54 @@
+{
+  "name": "@tomokisun/revenuecat-cli",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "CLI for the RevenueCat REST API v2 Charts & Metrics endpoints",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tomokisun/revenuecat-cli.git"
+  },
+  "keywords": [
+    "revenuecat",
+    "cli",
+    "metrics",
+    "analytics",
+    "subscriptions",
+    "mrr",
+    "revenue"
+  ],
+  "license": "MIT",
+  "files": [
+    "src/",
+    "skills/",
+    "scripts/"
+  ],
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "bin": {
+    "rc": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch run src/index.ts",
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit",
+    "prebuild": "bun run scripts/embed-skills.ts",
+    "build": "bun build --compile src/index.ts --outfile rc",
+    "link": "bun link"
+  },
+  "dependencies": {
+    "commander": "^13.0.0",
+    "@commander-js/extra-typings": "^13.0.0",
+    "cli-table3": "^0.6.5",
+    "chalk": "^5.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0",
+    "bun-types": "latest"
+  }
+}
