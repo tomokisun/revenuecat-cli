@@ -25,7 +25,7 @@ program
 Fetch chart data, overview metrics, and chart options from the RevenueCat REST API v2.
 Requires an API key (sk_xxx) with charts_metrics permissions.`
   )
-  .version("0.1.0")
+  .version("1.0.0")
   .option("--format <format>", "Output format: \"json\" outputs raw API response, \"table\" outputs human-readable table (default: \"table\")")
   .option("--project-id <id>", "RevenueCat project ID (e.g. proj1ab2c3d4). Overrides REVENUECAT_PROJECT_ID env var and config file")
   .option("--api-key <key>", "RevenueCat API secret key (sk_xxx). Overrides REVENUECAT_API_KEY env var and config file")

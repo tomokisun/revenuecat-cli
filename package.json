@@ -1,6 +1,6 @@
 {
   "name": "@tomokisun/revenuecat-cli",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "type": "module",
   "description": "CLI for the RevenueCat REST API v2 Charts & Metrics endpoints",
   "repository": {
