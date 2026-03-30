@@ -47,7 +47,7 @@
     "chalk": "^5.4.0"
   },
   "devDependencies": {
-    "typescript": "^5.7.0",
+    "typescript": "^6.0.2",
     "@types/node": "^22.0.0",
     "bun-types": "latest"
   }
